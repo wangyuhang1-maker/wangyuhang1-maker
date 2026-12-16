@@ -37,11 +37,6 @@ A FastAPI-based backend skeleton for AI-agent applications — my playground for
 
 `Python` · `FastAPI` · `AI Agents`
 
-### 💬 [java-websocket](https://github.com/wangyuhang1-maker/java-websocket)
-A lightweight social platform built around real-time WebSocket communication.
-
-`Java` · `WebSocket`
-
 ## Now
 
 - 📚 Working through neural networks & deep learning, then PyTorch in practice
